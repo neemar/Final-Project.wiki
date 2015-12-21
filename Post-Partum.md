@@ -9,10 +9,10 @@ We chose to take the prompt very literally by making a party-themed game, where 
 
 ## 3 things that went wrong
 * We had a lot of ideas and different tastes so it took us a long time to settle for something, and we ended up overscoping. 
-* Communication was sometimes a bit confusing. We went intermitently from Slack to Facebook, and we flooded a bit sometimes so it was not always easy to keep track of changes and decisions.
-* The files became really messy as time went on. We had redundant or unused scripts, several material folders, and assets named “ehhhh” or “adfuhgaflgg.” By the end of the project it was difficult to understand what was going on.
+* Communication was sometimes confusing. We went intermitently from Slack to Facebook, and we flooded a bit sometimes (especially when we had problems that required a lot of back-and-forth between some of the members) so it was not always easy to keep track of changes and decisions.
+* The files became really messy as time went on. We had redundant or unused scripts, several material folders, scenes all over the place, and assets named “ehhhh” or “adfuhgaflgg.” By the end of the project it was difficult to understand what was going on.
 
 ## 3 things that went right
 * Attendance was top notch! We had several meetings that everyone attended, and the team was almost always present in class.
 * Everyone got to do a little bit of everything, and team members were always helpful when we were stuck and open to new ideas and initiatives. Everybody was okay when some of their work had to be scrapped off too.
-* But for a few exceptions due to overscoping, everyone had their work done when they said it would be done. We could count on everyone to do what they said they would do in time. 
+* For a few exceptions due to overscoping, everyone had their work done when they said it would be done. We could count on everyone to do what they said they would do in time. 
