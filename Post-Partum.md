@@ -3,7 +3,7 @@
 ***
 
 
-We chose to take the prompt very literally by making a party-themed game, where two players would compete to become the bigger mess at an artsy soirée. We clearly underestimated the time it would take us to make our original idea of flirting and talking to people, so as time went on we ditched the story and trimmed until we got only the core concept of breaking and throwing objects around and get to 10 points before the other player. We were also able to polish more of the game’s other features thanks to that, like the apartment’s appearance, the breaking animation, fixing colliders for the 258th time… all the while struggling to understand how SourceTree works.
+We chose to take the prompt very literally by making a party-themed game, where two players would compete to become the bigger mess at an artsy soirée. We started off wanting to have a plot and actions like flirting with an ex, cutting TV wires, and the sort, along with breaking things. However, as we progressed, we realized we wouldn't have enough time to implement everything so we decided not to do the plot lines. We stuck with our idea of breaking things at a party but we wanted to make it more competitive and have the players feel like they can control the pace of the game. We ended up with a game about breaking cups and sculptures and players can toss things at the other player to shake their screen violently and slow them down. The faster pace of the game and ability to pick up and throw objects made it feel like there are a lot more things to do in the game. 
 
 ***
 
