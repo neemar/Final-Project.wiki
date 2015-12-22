@@ -9,7 +9,7 @@ We chose to take the prompt very literally by making a party-themed game, where 
 
 ## 3 things that went wrong
 * We had a lot of ideas and different tastes so it took us a long time to settle for something, and we ended up overscoping. 
-* Communication was sometimes confusing. We went intermitently from Slack to Facebook, and we flooded a bit sometimes (especially when we had problems that required a lot of back-and-forth between some of the members) so it was not always easy to keep track of changes and decisions.
+* Sometimes when we pull from GitHub, certain functions of the game works differently/doesn't work at all/colliders are different on different machines. 
 * The files became really messy as time went on. We had redundant or unused scripts, several material folders, scenes all over the place, and assets named “ehhhh” or “adfuhgaflgg.” By the end of the project it was difficult to understand what was going on.
 
 ## 3 things that went right
